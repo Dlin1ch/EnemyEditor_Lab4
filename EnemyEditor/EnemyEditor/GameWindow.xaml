@@ -64,6 +64,9 @@
 
             <Label Content="Стоимость апгрейда перезарядки:" FontWeight="Bold" Margin="0,5,0,0"/>
             <TextBlock x:Name="UpgradeCooldownCostText" FontSize="14"/>
+
+            <Button x:Name="SaveGameButton" Content="Сохранить игру" Height="30" Margin="0,20,0,0" Click="SaveGameButton_Click"/>
+            <Button x:Name="LoadGameButton" Content="Загрузить игру" Height="30" Margin="0,5,0,0" Click="LoadGameButton_Click"/>
         </StackPanel>
     </Grid>
 </Window>
